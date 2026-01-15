@@ -1,0 +1,35 @@
+# Environment variables
+.env
+.env.local
+*.log
+.DS_Store
+
+# Keep environment templates
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+
+# Backend
+backend/.env
+backend/node_modules/
+backend/uploads/
+backend/seed-output/
+
+# Code review graph
+.code-review-graph/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+*.swp
+*.swo
+
+# Misc
+*.zip
+*.tar.gz
